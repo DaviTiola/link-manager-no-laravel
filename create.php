@@ -56,4 +56,5 @@ try {
     // Se der erro (ex: código curto duplicado), avisa o frontend
     http_response_code(500); // 500 Internal Server Error
     echo json_encode(['erro' => 'Erro ao salvar no banco de dados: ' . $e->getMessage()]);
+
 }
